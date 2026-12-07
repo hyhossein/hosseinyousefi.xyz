@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Hossein Yousefi</title>
+  <link>https://hosseinyousefi.xyz/</link>
+  <description>Writing by Hossein Yousefi.</description>
+  <language>en</language>
+  <atom:link href="https://hosseinyousefi.xyz/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>From the Liquidity Center to Sanctions on Scientific Tools: A Political Economy Analysis of Inequality, Institutions, and Iranian Life in the Global Order</title>
+    <link>https://hosseinyousefi.xyz/writing/liquidity-center-to-sanctions/</link>
+    <guid>https://hosseinyousefi.xyz/writing/liquidity-center-to-sanctions/</guid>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+    <description>A political economy analysis of inequality, institutions, and Iranian life in the global order.</description>
+  </item>
+</channel>
+</rss>
