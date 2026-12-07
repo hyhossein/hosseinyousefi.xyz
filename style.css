@@ -19,6 +19,7 @@ strong { font-weight: 500; }
 .row > dd { display: grid; gap: .7rem; min-width: 0; }
 .item { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; }
 .item .note { color: var(--mute); font-size: .85rem; white-space: nowrap; }
+.idea { color: var(--ink); }
 .tags { display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; }
 @media (max-width: 560px) {
   .row { grid-template-columns: 1fr; gap: .4rem; }
