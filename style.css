@@ -38,3 +38,14 @@ article li::marker { color: #bbb; }
 .takeaways h2 { margin-top: 0; font-size: .78rem; text-transform: uppercase; letter-spacing: .12em; color: var(--mute); }
 .takeaways ul { list-style: none; padding: 0; }
 footer { margin-top: 4rem; font-size: .85rem; color: var(--mute); }
+
+/* Persian (rtl) */
+html[dir="rtl"] body { font-family: "Vazirmatn", "Geeza Pro", Tahoma, sans-serif; font-weight: 300; line-height: 1.95; }
+html[dir="rtl"] .name, html[dir="rtl"] article h1 { letter-spacing: 0; line-height: 1.5; }
+html[dir="rtl"] article h1 { font-weight: 300; }
+html[dir="rtl"] article ul { padding-left: 0; padding-right: 1.1rem; }
+html[dir="rtl"] .takeaways { border-left: 0; padding-left: 0; border-right: 1px solid var(--ink); padding-right: 1.3rem; }
+html[dir="rtl"] .takeaways ul { padding-right: 0; }
+html[dir="rtl"] .takeaways h2, html[dir="rtl"] .row > dt { letter-spacing: 0; text-transform: none; }
+html[dir="rtl"] strong { font-weight: 600; }
+.lang { margin-inline-start: .8rem; }
