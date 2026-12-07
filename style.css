@@ -48,4 +48,4 @@ html[dir="rtl"] .takeaways { border-left: 0; padding-left: 0; border-right: 1px 
 html[dir="rtl"] .takeaways ul { padding-right: 0; }
 html[dir="rtl"] .takeaways h2, html[dir="rtl"] .row > dt { letter-spacing: 0; text-transform: none; }
 html[dir="rtl"] strong { font-weight: 600; }
-.lang { margin-inline-start: .8rem; }
+.lang { margin: 0; }
